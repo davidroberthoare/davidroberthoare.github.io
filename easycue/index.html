@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EasyCue: lighting and sound for small theatres and schools</title>
+<meta name="description" content="EasyCue is a free, simple lighting and sound cue console for small theatres and schools. It runs on an ordinary Windows, Mac or Linux computer and uses inexpensive DMX or Art-Net hardware.">
+<style>
+  :root { --ink: #1d2433; --muted: #5b6577; --accent: #1f6f78; --soft: #eef4f5; --line: #dfe5ea; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  a { color: var(--accent); }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.25rem; }
+  header.top { padding: .9rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+  header.top .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .hero { background: linear-gradient(180deg, var(--soft), #fff); padding: 3rem 0 2rem; text-align: center; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 .5rem; letter-spacing: -.02em; }
+  .hero p.sub { font-size: 1.2rem; color: var(--muted); max-width: 40rem; margin: 0 auto 1.5rem; }
+  .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: .75rem 1.4rem; border-radius: 8px; font-weight: 600; margin: .25rem; }
+  .btn.alt { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
+  .shot { margin: 2rem auto 0; max-width: 56rem; }
+  .shot img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 10px 30px rgba(20,30,50,.25); }
+  .shot figcaption { color: var(--muted); font-size: .9rem; margin-top: .6rem; }
+  section { padding: 2.5rem 0; }
+  h2 { font-size: 1.6rem; margin: 0 0 1rem; letter-spacing: -.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.1rem; }
+  .card { border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.2rem; }
+  .card h3 { margin: 0 0 .3rem; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .97rem; }
+  .band { background: var(--soft); }
+  ul.tick { list-style: none; padding: 0; margin: 0; }
+  ul.tick li { padding-left: 1.6rem; position: relative; margin: .5rem 0; }
+  ul.tick li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 2rem; }
+  footer { border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: .9rem; }
+  .note { font-size: .92rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <strong>EasyCue</strong>
+    <span><a href="https://github.com/davidroberthoare/easycue3">Source on GitHub</a> · <a href="../">David Hoare</a></span>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Lighting and sound, in one simple console</h1>
+    <p class="sub">A free cue console for small theatres and schools. It runs on an ordinary computer and works with inexpensive DMX and Art-Net hardware.</p>
+    <a class="btn" href="https://github.com/davidroberthoare/easycue3/releases/latest">Download for Windows, Mac or Linux</a>
+    <a class="btn alt" href="#how">See how it works</a>
+    <figure class="shot">
+      <img src="screenshot.png" alt="The EasyCue window: a channel grid, colour controls, a cue list with lighting and sound cues, and a magic sheet of the stage." width="1080" height="710">
+      <figcaption>One cue list for lights and sound, with live channel control, colour mixing and a magic sheet of your stage.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Made for people who run the show, not the software</h2>
+    <p>EasyCue was built for a school drama program and a community theatre group. Students and volunteer operators can learn it quickly, and it is capable enough to run a real production. The goal is a console that is easy to pick up without the cost and complexity of a professional desk.</p>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid">
+      <div class="card"><h3>One cue list for lights and sound</h3><p>Lighting, sound and adjust cues sit in the same list. Press <strong>Space</strong> to GO. Set fade times and auto-follows so cues chain on their own.</p></div>
+      <div class="card"><h3>Easy to program</h3><p>Click channels, set levels, and record a cue from what you see on stage. Prefer a keyboard? Type commands like <code>1 thru 10 at 50</code>, in the style of professional consoles.</p></div>
+      <div class="card"><h3>Colour that makes sense</h3><p>Patch dimmers and LED fixtures, then pick colours with a colour wheel and sliders. Thirteen fixture types are included, and you can add your own.</p></div>
+      <div class="card"><h3>Run it from your phone</h3><p>Open the console from any phone or tablet on the venue wifi. There is nothing to install: scan a QR code. Fire cues, adjust fixtures and patch from the wings. An optional PIN keeps others out.</p></div>
+      <div class="card"><h3>Run the show from your script</h3><p>Load a PDF of your script and drop cue markers on the exact lines. During the show, click a marker to fire its cue.</p></div>
+      <div class="card"><h3>Safe for student operators</h3><p>Show Mode strips the screen down to big GO, BACK and STOP buttons and the script, so nobody changes the programming mid-show.</p></div>
+      <div class="card"><h3>Effects and chases</h3><p>Add waves, chases and colour effects to your cues, with fade in and out.</p></div>
+      <div class="card"><h3>Sound to the right speakers</h3><p>Play audio cues to any speakers or audio interface, and crossfade between outputs for multi-room or multi-speaker setups.</p></div>
+      <div class="card"><h3>Your shows are plain files</h3><p>Shows save as readable files you can copy, back up and move between computers. Audio and script files travel with the show folder.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>Cheap, common hardware</h2>
+      <p>You don't need a dedicated lighting desk. Any reasonably recent Windows, Mac or Linux computer will do, plus one of these ways to reach your lights:</p>
+      <ul class="tick">
+        <li><strong>USB-to-DMX adapters</strong>: Enttec DMX USB Pro, Enttec Open DMX USB, and low-cost FTDI-based clones such as the DSD TECH USB to DMX512 cable.</li>
+        <li><strong>Art-Net over Ethernet</strong>: send DMX over your network to an Art-Net node.</li>
+      </ul>
+      <p class="note">A single DMX universe (512 channels) is supported, which suits small venues. Windows needs the adapter manufacturer's driver for the Enttec USB Pro.</p>
+    </div>
+    <div>
+      <h2>Free and open source</h2>
+      <ul class="tick">
+        <li>No licence fees, accounts or subscriptions.</li>
+        <li>Works offline. Remote control stays on your own network.</li>
+        <li>Downloads for Windows, Mac and Linux.</li>
+        <li>Open source (GPL-3.0), so schools and groups can see how it works.</li>
+      </ul>
+      <p><a class="btn" href="https://github.com/davidroberthoare/easycue3/releases/latest">Get the latest version</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What it doesn't do (yet)</h2>
+    <p>EasyCue is deliberately small. It does not yet have palettes or presets, video playback, more than one DMX universe, or advanced moving-light features. Basic pan and tilt and straight DMX channels work. If you need a big touring rig, you'll want a larger console.</p>
+    <p class="note"><strong>A note on reliability:</strong> EasyCue is a hobby project, built and tested with a school and a community theatre group. Please rehearse thoroughly before relying on it for a performance. Bug reports and feedback are very welcome via <a href="https://github.com/davidroberthoare/easycue3/issues">GitHub</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    EasyCue by <a href="../">David Hoare</a> · <a href="https://github.com/davidroberthoare/easycue3">Source code</a> · <a href="https://github.com/davidroberthoare/easycue3/releases">All releases</a> · GPL-3.0-or-later
+  </div>
+</footer>
+</body>
+</html>
